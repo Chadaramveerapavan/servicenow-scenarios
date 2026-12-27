@@ -23,3 +23,6 @@ It shows only the teams related to the selected category. For example, **Databas
 
 ## Good to know
 If no category or property is found, all active groups are shown.
+
+## Demo
+[▶ Watch the demo video](https://chadaramveerapavan.github.io/servicenow-scenarios/01-assignment-group-filtering/Smart%20Assignment%20Group%20Filtering%20in%20ServiceNow.mp4)
