@@ -29,3 +29,6 @@ One button sends the workaround (temporary fix) to all linked active incidents.
 
 ## Good to know
 If the workaround text changes, it is shared again as a new comment.
+
+## Demo
+[▶ Watch the demo video](https://chadaramveerapavan.github.io/servicenow-scenarios/02-share-workaround/one-click-workaround-sharing.mp4)
