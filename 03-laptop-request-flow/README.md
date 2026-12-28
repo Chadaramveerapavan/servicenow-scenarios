@@ -28,8 +28,28 @@ A Service Catalog item with a Flow Designer flow that handles approval, task cre
 [Watch the demo](https://chadaramveerapavan.github.io/servicenow-scenarios/03-laptop-request-flow/laptop-request-automation-using-flow-designer.mp4)
 
 ## Screenshots
+
+### 1. Flow design
+The complete flow in Flow Designer, showing the manager check, approval, catalog task, and record updates.
+
 ![Flow design](screenshots/01-flow-design.png)
+
+### 2. Catalog form
+The form where an employee chooses the laptop details and gives a business reason.
+
 ![Catalog form](screenshots/02-catalog-form.png)
+
+### 3. Catalog task
+The task created for the Hardware group after the manager approves the request.
+
 ![Catalog task](screenshots/03-catalog-task.png)
+
+### 4. Request completed
+The requested item after the Hardware team closes the task as Closed Complete.
+
 ![Request completed](screenshots/04-request-completed.png)
+
+### 5. Request rejected
+The requested item after the manager rejects it. No catalog task is created.
+
 ![Request rejected](screenshots/05-request-rejected.png)
