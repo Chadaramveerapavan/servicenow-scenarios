@@ -8,7 +8,7 @@ Performance ratings are sensitive. Without security rules, users could read or c
 ## Solution
 Record-level and field-level Access Control Lists (ACLs) on a custom table, so the rules are enforced on the server.
 
-**Demo video:** [Watch the demo](https://github.com/Chadaramveerapavan/servicenow-scenarios/04-performance-rating-acl/private_performance_ratings_using_ACLs.mp4)
+**Demo video:** [Watch the demo](https://chadaramveerapavan.github.io/servicenow-scenarios/04-performance-rating-acl/private_performance_ratings_using_ACLs.mp4)
 
 ## Access matrix
 | User | Records visible | Can change |
