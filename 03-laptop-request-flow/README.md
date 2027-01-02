@@ -25,7 +25,7 @@ A Service Catalog item with a Flow Designer flow that handles approval, task cre
 - Flow Designer (If/Else, Ask For Approval, Create Catalog Task, Update Record)
 
 ## Demo video
-[Watch the demo](https://chadaramveerapavan.github.io/servicenow-scenarios/03-laptop-request-flow/videos/laptop-request-automation-using-flow-designer.mp4)
+[Watch the demo](https://chadaramveerapavan.github.io/servicenow-scenarios/03-laptop-request-flow/videos/laptop-request-flow-final.mp4)
 
 ## Screenshots
 
